@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f8f9fb;
+  font-family: 'Inter', sans-serif;
+}
+a{
+    text-decoration: none;
+}
+.signup-text{
+    text-align: center;
+}
+
+.login-card {
+  background: white;
+  padding: 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Typography */
+h2 { margin-bottom: 8px; font-weight: 700; }
+.subtitle { color: #666; font-size: 14px; margin-bottom: 24px; }
+
+/* Form Elements */
+.input-group { margin-bottom: 16px; }
+label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 6px; }
+
+input[type="email"], input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+/* Button & Links */
+.sign-in-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  margin-top: 20px;
+}
+
+.form-footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  margin-top: 10px;
+}
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin: 20px 0;
+}
+
+.divider::before,
+.divider::after {
+    content: '';
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+}
+
+.divider::before {
+    margin-right: 1em;
+}
+
+.divider::after {
+    margin-left: 1em;
+}
+
+.divider span {
+    color: #888; 
+    font-size: 0.8em; 
+    text-transform: uppercase;
+}
+#togglepassword {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #777;}
+.password-wrapper{
+    position: relative;
+    width: 400px;
+}
+#password{
+    width: 100%;
+    padding: 10px 40px 10px 10px;
+    box-sizing: border-box;
+}
+    </style>
+</head>
+<body>
+    <div class="login-container">
+  <div class="login-card">
+    <h2>Welcome Back</h2>
+    <p class="subtitle">Please enter your details to sign in.</p>
+    
+    <form>
+      <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" placeholder="name@company.com">
+      </div>
+      
+      <div class="input-group">
+        <label>Password</label>
+        <div class="password-wrapper">
+          <input type="password" id="password" placeholder="••••••••">
+          <span class="fa-sold fa-eye" id="togglepassword">👁️</span>
+        </div>
+      </div>
+      
+      <div class="form-footer">
+        <label><input type="checkbox"> Remember me</label>
+        <a href="#" class="forgot-link">Forgot Password?</a>
+      </div>
+      
+      <button type="submit" class="sign-in-btn">Sign In</button>
+    </form>
+    
+    <div class="divider"><span>OR</span></div>
+    <p class="signup-text">Don't have an account? <a href="#">Sign up for free</a></p>
+  </div>
+</div>
+
+</body>
+</html>
